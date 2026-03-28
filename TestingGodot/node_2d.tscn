@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://4pqund3nukl7"]
+
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1092469948]
+
+[node name="RenameTest" type="Sprite2D" parent="." unique_id=569326756]
+texture = ExtResource("1_wtcfe")
